@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Lunatic Auction - @yield('title')</title>
+  <title>Lelang Auction - @yield('title')</title>
   <meta name="csrf-token" content="{{csrf_token()}}">
 
   <meta content="" name="description">
@@ -50,7 +50,7 @@
 
       <a href="{{ route('masy.index') }}" class="logo d-flex align-items-center">
         <img src="assets/img/logo.png" alt="">
-        <span>Lunatic</span>
+        <span>Lelang</span>
       </a>
 
       <nav id="navbar" class="navbar">

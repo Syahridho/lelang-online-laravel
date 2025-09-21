@@ -16,6 +16,7 @@ class BiddingController extends Controller
         $lelang = Lelang::with('barang','image')->where('id_user', '=', null)->where('harga_akhir', '=', null)->where('status', 'dibuka')->orderBy('id_lelang', 'desc')->paginate(4);
         // $img = Image::find($lelang->barang->id_barang)->first();
 
+
         return view('masyarakat.home', compact('lelang'));
     }
 

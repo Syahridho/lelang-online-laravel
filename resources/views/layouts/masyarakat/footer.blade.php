@@ -6,7 +6,7 @@
         <div class="row gy-4">
           <div class="col-lg-5 col-md-12 footer-info">
             <a href="index.html" class="logo d-flex align-items-center">
-              <span>Lunatic Auction</span>
+              <span>Lelang Auction</span>
             </a>
             <p>Ikuti Kami di Sosial Media!! untuk info lelang lainnya</p>
             <div class="social-links mt-3">
@@ -23,11 +23,11 @@
 
           <div class="col-lg-2 col-md-12 footer-contact text-center text-md-start">
             <h4>Contact Us</h4>
-            <h6 class="fw-bold">Lunatic Studios</h6>
+            <h6 class="fw-bold">Lelang Studios</h6>
             <p><i class="bi bi-map"></i>  Jl. Raya Serua</p>
             <p><i class="bi bi-phone"></i>  +61 88xxxxxxxxx</p>
             <p><i class="bi bi-mailbox"></i>  Lnc.std@gmail.com</p>
-            <p><i class="ri ri-global-fill"></i>  Lunatic.studio.com</p>
+            <p><i class="ri ri-global-fill"></i>  Lelang.studio.com</p>
           </div>
 
         </div>

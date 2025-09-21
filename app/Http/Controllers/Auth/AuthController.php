@@ -84,7 +84,7 @@ class AuthController extends Controller
                 return redirect()->route('dashboard.index');
             }
         }
-        return redirect()->route('login.index')->withErrors(['error' => 'one of these credentials are not match'])->withInput();
+        return redirect()->route('login.index')->withErrors(['error' => 'Nama atau kata sandi salah'])->withInput();
     }
 
     public function logout()
